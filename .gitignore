@@ -1,0 +1,4 @@
+toolchain/
+keybase/
+testnet/keybase/
+*.log
